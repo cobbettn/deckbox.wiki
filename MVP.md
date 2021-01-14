@@ -8,6 +8,7 @@
 
 Not jsut text based show images of cards to make it more like builidng a deck IRL
 
-Example user flow:
+**Example user flow**:
+
 login -> list decks -> edit/create deck -> land back on decklist page again -> logout
 
