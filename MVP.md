@@ -1,5 +1,7 @@
 # MVP / (first sprint)
 
+* register
+
 * login/logout
 
 * create deck
