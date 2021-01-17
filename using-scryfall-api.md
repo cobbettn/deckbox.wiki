@@ -22,3 +22,6 @@ these can be chained together with "+"
 
 for example: a search for red enchantments:
 https://api.scryfall.com/cards/search/?q=type%3Aenchantment+c%3Ared
+
+Rate-Limiting:
+Scryfall asks  that users keep 50 – 100 milliseconds between each request. Just something to keep in mind. When retrieving data for a users deck for example, we should make sure to limit our request instead of battering their api with a request per card. There is a collection endpoint that we can use be kind to scryfall. This endpoint enforces a 75 card maximum which fits the 60 main / 15 sideboard. If Deckbop evolves to allow commander or cubes, we can split our requests into 75 card chunks.
