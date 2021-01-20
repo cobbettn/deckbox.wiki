@@ -5,22 +5,23 @@ document our own API endpoints here, maybe use swagger eventually
 TODO: looking implementing CRUD repository:
 https://docs.spring.io/spring-data/data-commons/docs/current/api/org/springframework/data/repository/CrudRepository.html
 
+# Endpoints:
 
-# /user
+## /user
 
 * POST
 
-# /user/{id}
+## /user/{id}
 
 * POST
 * GET
 * DELETE 
 
-# /deck
+## /deck
 
 * POST 
 
-# /deck/{id}
+## /deck/{id}
 
 * POST
 * GET
