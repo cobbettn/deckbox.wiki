@@ -7,21 +7,29 @@ https://docs.spring.io/spring-data/data-commons/docs/current/api/org/springframe
 
 # Endpoints:
 
-## /user
+## no auth required
 
-* POST
+### /login
 
-## /user/{id}
+* POST 
+
+### /user
+
+* POST (register)
+
+## auth required
+
+### /user/{id}
 
 * POST
 * GET
 * DELETE 
 
-## /deck
+### /deck
 
 * POST 
 
-## /deck/{id}
+### /deck/{id}
 
 * POST
 * GET
