@@ -9,13 +9,13 @@ https://docs.spring.io/spring-data/data-commons/docs/current/api/org/springframe
 
 ## no auth required
 
-### /login
+### /user/login
 
 * POST 
 
-### /user
+### /user/register
 
-* POST (register)
+* POST 
 
 ## auth required
 
