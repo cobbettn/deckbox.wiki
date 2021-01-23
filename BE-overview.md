@@ -14,9 +14,9 @@
 
 **User on Vue app makes a request to the backend**:
 
-Vue --(http request)--> BE -> Controller -> Service -> DAO -> Database
+Vue → (http request) → BE → Controller → Service → DAO -> Database
 
 **Data being returned to the user**:
 
-Vue <--(http response)-- BE <- Controller <- Service <- DAO <- Database
+Vue ← (http response) ← BE ← Controller ← Service ← DAO ← Database
 
