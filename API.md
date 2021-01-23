@@ -7,7 +7,7 @@ https://docs.spring.io/spring-data/data-commons/docs/current/api/org/springframe
 
 # Endpoints:
 
-## no auth required
+## no auth
 
 ### /user/login
 
