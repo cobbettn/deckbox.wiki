@@ -1,10 +1,10 @@
 ### Controller
 * HTTP request/response
-* top-most try catch
+* topmost try/catch
 ### Service
 * Business logic
-* handles sql result sets
 * prepare sql statements
+* handles sql result sets
 ### DAO
 * executes prepared sql statements
 * return results
