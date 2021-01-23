@@ -5,6 +5,7 @@
 * Business logic
 * prepare sql statements
 * handles sql result sets
+* logging
 ### DAO
 * executes prepared sql statements
 * return results
