@@ -11,4 +11,4 @@
 ### Prod
 * connects to prod db
 * api runs on its own app server
-* frontend is a hosted website
+* frontend lives at its own web address
