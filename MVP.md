@@ -1,16 +1,17 @@
 # MVP
 
-* register
+* register/activate
 
 * login/logout
 
-* create deck
+* profile page
 
-* view decks (decks you've created)
+* create deck/edit deck
+
+* view decks you've created
 
 * ALL api endpoints working for full CRUD functionality
 
-Not jsut text based show images of cards to make it more like builidng a deck IRL
 
 **Example user flow**:
 
