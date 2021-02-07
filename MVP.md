@@ -1,4 +1,4 @@
-# MVP / (first sprint)
+# MVP
 
 * register
 
